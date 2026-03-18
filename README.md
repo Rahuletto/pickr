@@ -13,3 +13,15 @@ Inspired from the concept [ScribblePen](https://scribblepen.com/)
 
 > [!IMPORTANT]
 > This can never be an accurate color picker as camera sensor, lighting conditions can take a hit on the color accuracy! It can still give a near-to-perfect color code tho. Trust your eyes ✨
+
+### Linting & formatting
+
+Linting uses [oxlint](https://oxlint.dev/) and formatting uses [oxfmt](https://oxfmt.dev/).
+Configuration lives in `.oxlintrc.json` and `.oxfmtrc.json`.
+
+| Command             | What it does                         |
+| ------------------- | ------------------------------------ |
+| `bun run lint`      | Check for lint errors                |
+| `bun run lint:fix`  | Auto-fix lint issues where possible  |
+| `bun run format`    | Format source files                  |
+| `bun run format:check` | Check formatting without writing  |
