@@ -22,5 +22,8 @@
     "react-dom": "^18.2.0",
     "typescript": "^5.3.3",
     "vite-plugin-pwa": "^0.19.2"
+  },
+  "overrides": {
+    "devalue": "5.9.3"
   }
 }
