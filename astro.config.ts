@@ -4,13 +4,13 @@ import compress from "astro-compress";
 import { VitePWA } from "vite-plugin-pwa";
 import { manifest, seoConfig } from "./utils/seoConfig";
 
-import vercelStatic from "@astrojs/vercel/static";
+import vercel from "@astrojs/vercel";
 
 // https://astro.build/config
 export default defineConfig({
   site: seoConfig.baseURL,
   output: "static",
-  adapter: vercelStatic(),
+  adapter: vercel(),
 
   integrations: [react(), compress()],
   vite: {
