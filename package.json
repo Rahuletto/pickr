@@ -24,6 +24,6 @@
     "vite-plugin-pwa": "^0.19.2"
   },
   "overrides": {
-    "sharp": "0.35.5"
+    "svgo": "3.3.5"
   }
 }
