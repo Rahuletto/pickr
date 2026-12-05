@@ -24,6 +24,7 @@
     "vite-plugin-pwa": "^0.19.2"
   },
   "overrides": {
-    "mdast-util-to-hast": "13.2.1"
+    "mdast-util-to-hast": "13.2.1",
+    "terser": "5.51.3"
   }
 }
