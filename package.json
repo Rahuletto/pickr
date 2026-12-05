@@ -24,7 +24,6 @@
     "vite-plugin-pwa": "^0.19.2"
   },
   "overrides": {
-    "deepmerge-ts": "8.0.0",
-    "tar": "8.0.2"
+    "brace-expansion": "2.1.4"
   }
 }
