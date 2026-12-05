@@ -24,6 +24,6 @@
     "vite-plugin-pwa": "^0.19.2"
   },
   "overrides": {
-    "serialize-javascript": "7.0.3"
+    "sharp": "0.35.5"
   }
 }
