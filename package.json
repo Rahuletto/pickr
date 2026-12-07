@@ -8,6 +8,9 @@
     "build": "astro check && astro build",
     "preview": "astro preview",
     "astro": "astro",
+    "build:workers": "astro build --config astro.config.cloudflare.ts",
+    "deploy:workers": "npm run build:workers && wrangler deploy --config wrangler.jsonc",
+    "preview:workers": "astro preview --config astro.config.cloudflare.ts",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
     "format": "oxfmt",
@@ -35,6 +38,7 @@
   },
   "devDependencies": {
     "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0"
+    "oxlint": "^1.96.0",
+    "wrangler": "^4.169.1"
   }
 }
